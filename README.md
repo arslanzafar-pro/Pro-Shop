@@ -1,6 +1,6 @@
-# Proshop
+# Pro-shop
 
-Proshop is a full-stack e-commerce application built using the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to browse and purchase products online.
+Pro-shop is a full-stack e-commerce application built using the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to browse and purchase products online.
 
 ## Features
 
@@ -24,12 +24,12 @@ Proshop is a full-stack e-commerce application built using the MERN stack (Mongo
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-username/proshop.git
+   git clone https://github.com/your-username/pro-shop.git
    ```
 2. **Navigate to the project folder:**
 
    ```bash
-    cd proshop
+    cd pro-shop
     ```
 3. **Install dependencies for both frontend and backend:**
 
