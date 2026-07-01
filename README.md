@@ -24,7 +24,7 @@ Pro-shop is a full-stack e-commerce application built using the MERN stack (Mong
 1. **Clone the repository:**
 
    ```bash
-   git clone https://github.com/your-username/pro-shop.git
+   git clone https://github.com/arslanzafar-pro/pro-shop.git
    ```
 2. **Navigate to the project folder:**
 
