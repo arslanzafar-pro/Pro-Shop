@@ -1,6 +1,6 @@
-# Pro-shop
+# Pro-Shop
 
-Pro-shop is a full-stack e-commerce application built using the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to browse and purchase products online.
+Pro-Shop is a full-stack e-commerce application built using the MERN stack (MongoDB, Express.js, React, Node.js). It allows users to browse and purchase products online.
 
 ## Features
 
